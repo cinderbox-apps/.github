@@ -1,3 +1,5 @@
+<img src="cinderbox-logo.svg" width="96" height="96" alt="Cinderbox logo">
+
 # Cinderbox
 
 Small, focused Android apps that work offline.
