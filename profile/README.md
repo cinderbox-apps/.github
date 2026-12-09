@@ -5,8 +5,8 @@ Small, focused Android apps that each do one job well.
 
 ## 🎯 What We Make
 
-- **Tools for real work**: apps that do the math or the paperwork, so you can get on with the job.
-- **One job per app**: each app solves one problem and keeps its screens simple.
+- **Tools for Real Work**: apps that do the math or the paperwork, so you can get on with the job.
+- **One Job per App**: each app solves one problem and keeps its screens simple.
 
 ## 🛠 How We Build
 
@@ -19,14 +19,14 @@ Small, focused Android apps that each do one job well.
 
 | App | What It Does | Data | Status |
 |---|---|---|---|
-| 12V Solar Planner | Sizes battery, solar, wire gauge and fuses for vans, RVs and boats. | Offline, no account | Coming soon to Google Play |
+| 12V Solar Planner | Sizes battery, solar, wire gauge and fuses for vans, RVs and boats. | Offline, No Account | Coming Soon to Google Play |
 
 ## 📫 Contact
 
 | | |
 |---|---|
 | **Email** | [cinderbox.apps@gmail.com](mailto:cinderbox.apps@gmail.com) |
-| **Legal** | [Privacy policies and terms](https://cinderbox-apps.github.io/cinderbox-legal/) |
+| **Legal** | [Privacy Policies and Terms](https://cinderbox-apps.github.io/cinderbox-legal/) |
 
 ---
 
