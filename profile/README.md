@@ -20,6 +20,8 @@ Small, focused Android apps that each do one job well.
 | App | What It Does | Data | Status |
 |---|---|---|---|
 | 12V Solar Planner | Sizes battery, solar, wire gauge and fuses for vans, RVs and boats. | Offline, No Account | Coming Soon to Google Play |
+| Candle Pour Planner | Works out wax, fragrance oil and cost for each candle batch. | Offline, No Account | Coming Soon to Google Play |
+| Pexo | Jobs, customers, service forms and payments for small pest control firms. | Online, Account Required | Coming Soon to Google Play |
 
 ## 📫 Contact
 
