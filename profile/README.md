@@ -1,7 +1,16 @@
-# Cinderbox 🔥
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo/cinderbox-horizontal-dark.svg">
+  <img alt="Cinderbox" src="assets/logo/cinderbox-horizontal-light.svg" width="400">
+</picture>
+
 ## Android Apps · Planning Tools · Field Tools
 
 Small, focused Android apps that each do one job well.
+
+![Flutter](assets/badges/flutter.svg)
+![Dart](assets/badges/dart.svg)
+![Android](assets/badges/android.svg)
+![Google Play](assets/badges/google-play.svg)
 
 ## 🎯 What We Make
 
